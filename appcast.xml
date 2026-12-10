@@ -3,6 +3,17 @@
     <channel>
         <title>Frontale</title>
         <item>
+            <title>1.1</title>
+            <pubDate>Wed, 09 Dec 2026 18:55:19 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://alecaram007.github.io/frontale-app/download/Frontale-10.dmg" length="2586448" type="application/octet-stream" sparkle:edSignature="/ZC3Sj8mQ4jpv4J3csLsO7Z18LcR279Ts0fktElqSxFhS2PLCACSnsbo2h67JYltzxYoXAcZSGLVHU2Ex0i4AA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://alecaram007.github.io/frontale-app/download/Frontale10-8.delta" sparkle:deltaFrom="8" length="249694" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GJCmsSUlAr6gASkmGmrg7nH7z/hjNx0eNvj0Qj3FJUo7bnc/bH0KbTTovjxDS9ICb9HNadHXMe0Q91dJ/NaKAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Sun, 25 Oct 2026 14:44:47 +0100</pubDate>
             <sparkle:version>8</sparkle:version>
